@@ -9,3 +9,13 @@ def test_home():
     assert response.json == {
         "message": "Hello CI/CD"
     }
+
+def test_home_res():
+    client = app.test_client()
+
+    response = client.get("/res/")
+
+    assert response.status_code == 200
+    assert response.json == {
+        "success": True
+    }
