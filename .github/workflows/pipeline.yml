@@ -28,3 +28,17 @@ jobs:
 
       - name: Run Tests
         run: python -m pytest
+
+      - name: Check Runner Environment
+        run: |
+          echo "Operating System:"
+          uname -a
+
+          echo "Python Version:"
+          python --version
+
+          echo "Current Directory:"
+          pwd
+
+          echo "Project Files:"
+          ls -la
