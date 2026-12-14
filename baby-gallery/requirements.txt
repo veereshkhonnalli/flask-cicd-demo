@@ -1,2 +1,0 @@
-flask
-Pillow>=12,<13
