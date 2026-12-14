@@ -19,3 +19,14 @@ def test_home_res():
     assert response.json == {
         "success": True
     }
+
+def test_home_res1():
+    client = app.test_client()
+
+    response = client.get("/res1/")
+
+    assert response.status_code == 200
+    assert response.json == {
+        "success": False
+    }
+
